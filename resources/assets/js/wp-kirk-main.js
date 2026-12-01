@@ -5,11 +5,18 @@
  *
  */
 
+/* global jQuery, wpKirkLanguages -- jQuery from WordPress, wpKirkLanguages from wp_localize_script() */
+
+/**
+ * @param {Function} $ jQuery, passed in so the sample can use `$` safely.
+ */
 (function ($) {
   'use strict';
 
   function openAlert() {
-    alert(wpKirkLanguages.greeting + ' ' + $().jquery);
+    // An alert on purpose: the sample shows the translated greeting the PHP localized.
+    // eslint-disable-next-line no-alert
+    window.alert(wpKirkLanguages.greeting + ' ' + $().jquery);
   }
 
   openAlert();

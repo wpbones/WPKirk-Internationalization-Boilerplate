@@ -1,1 +1,1 @@
-!function(e){"use strict";function n(){alert(wpKirkLanguages.greeting+" "+e().jquery)}n(),e("#open-alert").on("click",n)}(jQuery);
+!function(e){"use strict";function n(){window.alert(wpKirkLanguages.greeting+" "+e().jquery)}n(),e("#open-alert").on("click",n)}(jQuery);
