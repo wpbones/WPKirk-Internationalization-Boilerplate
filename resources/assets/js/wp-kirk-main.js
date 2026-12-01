@@ -8,7 +8,7 @@
 /* global jQuery, wpKirkLanguages -- jQuery from WordPress, wpKirkLanguages from wp_localize_script() */
 
 /**
- * @param {Function} $ jQuery, passed in so the sample can use `$` safely.
+ * @param {typeof jQuery} $ jQuery, passed in so the sample can use `$` safely.
  */
 (function ($) {
   'use strict';
